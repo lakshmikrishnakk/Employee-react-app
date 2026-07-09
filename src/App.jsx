@@ -6,7 +6,8 @@ import './App.css'
 import Addemployee from './components/Addemployee'
 import Searchemployee from './components/Searchemployee'
 import DeleteEmployee from './components/DeleteEmployee'
-import { BrowserRouter, Route, Router, Routes } from 'react-router-dom'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import Viewemploye from './components/Viewemploye'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,6 +20,7 @@ function App() {
           <Route path='/' element={<Addemployee/>} />
           <Route path='/search' element={<Searchemployee/>} />
           <Route path='/delete' element={<DeleteEmployee/>} />
+          <Route path='/view' element={<Viewemploye/>} />
         </Routes>
         
         </BrowserRouter>
