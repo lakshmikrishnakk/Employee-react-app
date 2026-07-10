@@ -1,7 +1,19 @@
-import React from 'react'
+import React, { useState } from 'react'
 import NavigationBar from './NavigationBar'
 
 const Viewemploye = () => {
+  const[data,changeData]=useState
+  (
+    [
+      {"name":"appu","employeeid":7,"phone number":"1234567890","desigination":"HR"},
+      {"name":"avany","employeeid":6,"phone number":"1236547890","desigination":"Coder"},
+      {"name":"arathy","employeeid":5,"phone number":"98764567890","desigination":"Tester"},
+      {"name":"sandra","employeeid":4,"phone number":"09876567890","desigination":"CEO"},
+      {"name":"shivani","employeeid":3,"phone number":"3454567890","desigination":"Manager"},
+      {"name":"manu","employeeid":2,"phone number":"3434567890","desigination":"Staff"},
+    ]
+  )
+  
   return (
     
     <div>
@@ -15,68 +27,23 @@ const Viewemploye = () => {
       <th scope="col">Designation</th>
     </tr>
   </thead>
-  <tbody>
+  {data.map(
+    (Value,index) => {return(<tbody>
     <tr>
-      <th scope="row">sam</th>
-      <td>01</td>
-      <td>9675847567</td>
-      <td>HR</td>
+      <th scope="row">{Value.name}</th>
+      <td>{Value.employeeid}</td>
+      <td>{Value['phone number']}</td>
+      <td>{Value.desigination}</td>
     </tr>
-    <tr>
-      <th scope="row">suni</th>
-      <td>02</td>
-      <td>9675847567</td>
-      <td>Staff</td>
-    </tr>
-    <tr>
-      <th scope="row">anu</th>
-      <td>03</td>
-      <td>9675847567</td>
-      <td>staff</td>
-    </tr>
-    <tr>
-      <th scope="row">manu</th>
-      <td>04</td>
-      <td>9675847567</td>
-      <td>Staff</td>
-    </tr>
-    <tr>
-      <th scope="row">vinu</th>
-      <td>05</td>
-      <td>9675847567</td>
-      <td>HR</td>
-    </tr>
-    <tr>
-      <th scope="row">kannan</th>
-      <td>06</td>
-      <td>9675847567</td>
-      <td>Staff</td>
-    </tr>
-    <tr>
-      <th scope="row">sumu</th>
-      <td>07</td>
-      <td>9675847567</td>
-      <td>staff</td>
-      
-    </tr>
-    <tr>
-      <th scope="row">rayan</th>
-      <td>08</td>
-      <td>9675847567</td>
-      <td>Staff</td>
-    </tr>
-    <tr>
-      <th scope="row">anu</th>
-      <td>09</td>
-      <td>9675847567</td>
-      <td>staff</td>
-    </tr>
-    <tr>
-      <th scope="row">karthi</th>
-      <td>10</td>
-      <td>9675847567</td>
-      <td>Staff</td>
-    </tr>
+  
+  
+    
+    
+    
+   
+   
+    
+   
   </tbody>
 </table>
     </div>
